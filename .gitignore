@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model weights & temporary downloads
+weights/*.pth
+weights/*.tmp
+*.pth
+
+# Build & packaging outputs
+dist/
+build/
+*.spec
+
+# Runtime outputs & logs
+upscaled/
+split_output/
+crash_log.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
